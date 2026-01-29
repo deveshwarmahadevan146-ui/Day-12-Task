@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block and Inline</title>
+    <style>
+        .block-inline{
+            display: inline;
+            background-color: lightsalmon;
+            color: black;
+        }
+        .inline-block{
+            display: block;
+            background-color: aqua;
+        }
+        .inlinetoblock{
+            display: inline-block;
+            height: 50px;
+            width: 150px;
+            background-color: lightgreen;
+            text-align: center;
+            line-height: 15px;
+        }
+    </style>
+  </head>
+  <body>
+    <p class="block-inline">
+     Here Block element is converted to inline element
+    </p>
+    <br><br><br>
+    <span class="inline-block">
+        Here Inline element is converted to block element.
+    </span>
+    <br><br><br>
+    <span class="inlinetoblock">
+        Here we can set width and height for inline block elements
+    </span>
+  </body>
+</html>
